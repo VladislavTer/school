@@ -1,0 +1,41 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <h2 class="about-subtitle">Главная > Новости > Фестиваль «Карамель»</h2>
+        <h1 class="about-title">Фестиваль «Карамель»</h1>
+        <button class="date-btn">7 ноября 2024 года</button>
+        <div class="about__container about__containerNews">
+            <div class="about__container_img">
+                <img th:src="@{/images/karamell.svg}">
+            </div>
+            <div class="about__container_info">
+                <p class="about__container_info-item">На базе нашей школы прошли просмотры видео работ регионального конкурс-фестиваля детского видео "Карамель".<br>
+                    Участники со всех уголков нашей огромной страны присылали свои работы.
+                    <br><br>
+                    Экспертами и членами детского жюри было отобрано для участия 30 работ в различных номинациях.
+                    <br><br>
+                    Обучающиеся школы просмотрели видео и отдали свой голос за понравившуюся работу.
+                    <br><br>
+                    Организаторы фестиваля подводят итоги. Впереди нас ждёт оглашение результатов. Узнаем имена победителей.
+                    <br><br>
+                    #ФестивальКарамель</p>
+            </div>
+        </div>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

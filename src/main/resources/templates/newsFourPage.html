@@ -1,0 +1,45 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title th:text="${title}"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+  <link rel="stylesheet" th:href="@{/css/fontello.css}">
+  <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+  <link rel="stylesheet" th:href="@{/css/about.css}">
+  <script th:src="@{/js/script.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+  <main class="main">
+    <h2 class="about-subtitle">Главная > Новости > Итоги конкурсного отбора в 10 класс</h2>
+    <h1 class="about-title">Итоги конкурсного отбора в 10 класс</h1>
+    <button class="date-btn">1 августа 2024 года</button>
+    <div class="about__container about__containerNews ticket__containerNews">
+      <div class="about__container_img">
+        <img th:src="@{/images/receptionInThenClass.jpg}" style="border-radius: 15px;">
+      </div>
+      <div class="about__container_info ticket__container_info">
+        <p class="about__container_info-item">Уважаемые ученики и родители!
+          <br><br>
+          С радостью сообщаем об итогах конкурсного отбора в 10 класс нашей школы на 2024-2025 учебный год.
+          <br><br>
+          По итогам отбора были сформированы списки обучающихся, которые успешно прошли все этапы конкурса. Мы поздравляем обучающихся с поступлением в 10 класс.
+          С рейтинговым списком можно ознакомиться в кабинете директора школы.
+          <br><br>
+          Мы благодарим всех участников за проявленный интерес и активность. Каждый из вас продемонстрировал отличные знания и желание развиваться. Тем, кто не прошел в этом году, мы рекомендуем не отчаиваться и продолжать работать над собой. У нас впереди много возможностей для обучения и самосовершенствования.
+          <br><br>
+          Тем обучающимся, которые не поступили, можно забрать документы в кабинете директора школы.
+          <br><br>
+          Поздравляем и желаем всем успехов в новом учебном году!
+          <br><br>
+          С уважением, Администрация школы</p>
+      </div>
+    </div>
+  </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

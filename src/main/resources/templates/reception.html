@@ -1,0 +1,70 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <h2 class="about-subtitle">Главная > Приём в школу</h2>
+        <h1 th:text="${title}" class="about-title"></h1>
+        <div class="about__container">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Как записать ребёнка в школу</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Нормативные документы</h3>
+                <p class="about__container-info"><a href="https://t426768.sch.obrazovanie33.ru/upload/site_files/68/P488_2024_скан.pdf">📌Постановление администрации города Владимира от 12.03.2024 № О закреплении территорий города Владимира за муниципальными общеобразовательными организациями и признании утратившим силу постановления администрации города Владимира от 10.03.2023 № 488 "О закреплении территории города Владимира за муниципальными общеобразовательными организациями и признании утратившим силу постановления администрации города Владимира от 10.03.2023 № 1140"</a> <br> <a href="https://t426768.sch.obrazovanie33.ru/upload/site_files/68/Правила%20приема%20от%202022%20года%20с%20изменениями%202023%20с%20подписью.pdf">📌Правила приема на обучение.pdf</a> </p>
+            </div>
+        </div>
+        <section class="main__section">
+            <div class="about__container">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Запись в 1 класс</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <p class="about__container-info">Уважаемые родители будущих первоклассников!
+                        С 1 апреля начинается ПРИЕМ ЗАЯВЛЕНИЙ НА ОБУЧЕНИЕ В 1 КЛАСС для детей, имеющих право внеочередного, первоочередного, преимущественного приема, а также проживающих на закрепленной территории
+                        Для детей, не проживающих на закрепленной территории, прием заявлений о приеме на обучение в первый класс начинается 6 июля текущего года до момента заполнения свободных мест, но не позднее 5 сентября текущего года.<br>
+                        Заявление можно подать одним из следующих способов:<br>
+                        📌в электронной форме посредством ЕПГУ (единый портал государственных и муниципальных услуг <a href="https://www.gosuslugi.ru/">https://www.gosuslugi.ru/</a>);<br>
+                        📌в электронной форме на сайте образование33.рф;<br>
+                        📌 через операторов почтовой связи общего пользования заказным письмом с уведомлением о вручении;<br>
+                        📌лично в общеобразовательную организацию.</p>
+                </div>
+            </div>
+            <div class="about__container">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Необходимые документы для записи в 1 класс</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <p class="about__container-info"><a href="https://t426768.sch.obrazovanie33.ru/upload/site_files/68/Образец%20заявления.pdf">✅Заявление на имя директора школы;</a><br>
+                        ✅Свидетельство о регистрации ребенка по месту жительства или по месту пребывания на закрепленной территории (справка из домоуправления на имя ребенка о его регистрации на закрепленной территории) – оригинал + копия;
+                        <br>✅Документ, удостоверяющий личность родителя (законного представителя) оригинал + копия;
+                        <br>✅Свидетельство о рождении ребенка и его СНИЛС – оригинал + копия;
+                        <br><a href="https://docviewer.yandex.ru/view/2022915271/?*=ldeaaTvxu2Jbhd0UZd2odMH5WtF7InVybCI6Imh0dHBzOi8vY3ZyLmNlbnRlcnN0YXJ0LnJ1L3NpdGVzL2N2ci5jZW50ZXJzdGFydC5ydS9maWxlcy90aXBvdmFmX2Zvcm1hX3NvZ2xhc2l5YV9uYV9vYnJhYm90a3VfcGVyc29uYWxueWhfZGFubnloX3NvdHJ1ZG5pa292JTIwKDMpLnBkZiIsInRpdGxlIjoidGlwb3ZhZl9mb3JtYV9zb2dsYXNpeWFfbmFfb2JyYWJvdGt1X3BlcnNvbmFsbnloX2Rhbm55aF9zb3RydWRuaWtvdiAoMykucGRmIiwibm9pZnJhbWUiOnRydWUsInVpZCI6IjIwMjI5MTUyNzEiLCJ0cyI6MTczNjg3OTkxNDkyMywieXUiOiI1NDEzNzA4OTMxNjc1Njg0NDkxIiwic2VycFBhcmFtcyI6InRtPTE3MzY4Nzk5MTAmdGxkPXJ1Jmxhbmc9cnUmbmFtZT10aXBvdmFmX2Zvcm1hX3NvZ2xhc2l5YV9uYV9vYnJhYm90a3VfcGVyc29uYWxueWhfZGFubnloX3NvdHJ1ZG5pa292JTIwKDMpLnBkZiZ0ZXh0PSVEMSU4MSVEMCVCRSVEMCVCMyVEMCVCQiVEMCVCMCVEMSU4MSVEMCVCOCVEMSU4RislRDAlQkQlRDAlQjArJUQwJUJFJUQwJUIxJUQxJTgwJUQwJUIwJUQwJUIxJUQwJUJFJUQxJTgyJUQwJUJBJUQxJTgzKyVEMCVCRiVEMCVCNSVEMSU4MCVEMSU4MSVEMCVCRSVEMCVCRCVEMCVCMCVEMCVCQiVEMSU4QyVEMCVCRCVEMSU4QiVEMSU4NSslRDAlQjQlRDAlQjAlRDAlQkQlRDAlQkQlRDElOEIlRDElODUrJUQwJUJFJUQwJUIxJUQxJTgwJUQwJUIwJUQwJUI3JUQwJUI1JUQxJTg2JnVybD1odHRwcyUzQS8vY3ZyLmNlbnRlcnN0YXJ0LnJ1L3NpdGVzL2N2ci5jZW50ZXJzdGFydC5ydS9maWxlcy90aXBvdmFmX2Zvcm1hX3NvZ2xhc2l5YV9uYV9vYnJhYm90a3VfcGVyc29uYWxueWhfZGFubnloX3NvdHJ1ZG5pa292JTI1MjAlMjgzJTI5LnBkZiZscj0xOTImbWltZT1wZGYmbDEwbj1ydSZzaWduPTNhZDVkZjhlZmY0MjE1NjRlYzg3NjJjYWIzODNjMTMzJmtleW5vPTAifQ%3D%3D&amp;lang=ru" class="approval-link">✅Согласия на обработку персональных данных;</a>
+                        <br>📝Прием документов проводится по адресу: г. Владимир, ул. Стрелецкая 7а, кабинет 102.
+                        <br>График приема документов ( по предварительной записи):
+                        <br>Понедельник - 16:30 - 18:00;
+                        <br>Вторник - 8:30-11:30;
+                        <br>Среда - 16:30-18:00;
+                        <br>Четверг - 8:30-11:30.
+                        <br>☎️ 32-21-82.
+                        <br>Контактное лицо - секретарь учебной части Юранева Светлана Александровна.
+                        <br>Всего вакантных мест: 50 мест.
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

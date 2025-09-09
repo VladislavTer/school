@@ -1,0 +1,34 @@
+<div th:fragment="nav">
+  <nav class="nav">
+    <div class="nav__logo">
+      <a href="/">
+        <img th:src="@{/images/gerb.svg}" width="80">
+      </a>
+      <a href="/">
+        <img th:src="@{/images/gerbSchool.svg}" width="80">
+      </a>
+    </div>
+    <ul class="nav__menu">
+      <li class="nav__menu-item">
+        <a href="/">Главная</a>
+      </li>
+      <li class="nav__menu-item">
+        <a href="/about">Сведения об ОО</a>
+      </li>
+      <li class="nav__menu-item">
+        <a href="/menu">Питание</a>
+      </li>
+      <li class="nav__menu-item">
+        <a href="#footer">Контакты</a>
+      </li>
+    </ul>
+    <div class="nav__link">
+      <a href="https://vk.com/22schoolvld">
+        <img th:src="@{/images/wk.svg}">
+      </a>
+      <a href="https://sferum.ru/?p=start">
+        <img th:src="@{/images/sferum.svg}" width="44">
+      </a>
+    </div>
+  </nav>
+</div>

@@ -1,0 +1,60 @@
+<div th:fragment="footer">
+    <footer class="footer" id="footer">
+        <div class="footer__container">
+            <div class="footer__column">
+                <h6 th:text="|Муниципальное общеобразовательное учреждение г. Владимира «Cредняя общеобразовательная школа № 22» (МБОУ «СОШ № 22»)|" class="footer-title" />
+                <h6 th:text="|Контакты|" class="footer-title contact-title" />
+                <ul class="contact__menu">
+                    <li th:text="|8 (4922) 32-21-82|" class="contact__menu-item" />
+                    <li th:text="|sch22@vladedu.ru|" class="contact__menu-item" />
+                    <li th:text="|600000, Россия, Владимирская область, г. Владимир, Стрелецкая улица, д. 7-А|" class="contact__menu-item" />
+                </ul>
+                <div class="footer__container_socialNetwork">
+                    <img th:src="@{/images/wk.svg}">
+                    <img th:src="@{/images/sferum.svg}" width="44" class="sferum">
+                </div>
+                <p th:text="|©2017 - 2024 Министерство образования и молодежной политики Владимирской области. Все права защищены.|" class="contact-info" />
+            </div>
+            <div class="footer__column">
+                <div>
+                    <h6 th:text="|Родителям|" class="footer-title contact-title" />
+                    <ul class="contact__menu">
+                        <li th:text="|Оздоровительная кампания|" class="contact__menu-item" />
+                        <li th:text="|Информация по содержанию модулей ОРКСЭ|" class="contact__menu-item" />
+                        <li th:text="|Профилактика ОРВИ, коронавируса|" class="contact__menu-item" />
+                        <li th:text="|Бланки, шаблоны|" class="contact__menu-item" />
+                        <li th:text="|ПФДО|" class="contact__menu-item" />
+                        <li th:text="|График оценочных процедур|" class="contact__menu-item" />
+                    </ul>
+                </div>
+                <div class="footer-item">
+                    <h6 th:text="|Информация|" class="footer-title contact-title" />
+                    <ul class="contact__menu">
+                        <li th:text="|Контакты|" class="contact__menu-item" />
+                        <li th:text="|Закондательная карта|" class="contact__menu-item" />
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__column">
+                <div>
+                    <h6 th:text="|Ученикам|" class="footer-title contact-title" />
+                    <ul class="contact__menu">
+                        <li th:text="|Информация по содержанию модулей ОРКСЭ|" class="contact__menu-item contact__menu-item_empty" />
+                        <li th:text="|ㅤ|" class="contact__menu-item contact__menu-item_empty" />
+                        <li th:text="|ㅤ|" class="contact__menu-item contact__menu-item_empty" />
+                        <li th:text="|ㅤ|" class="contact__menu-item contact__menu-item_empty" />
+                        <li th:text="|ㅤ|" class="contact__menu-item contact__menu-item_empty" />
+                        <li th:text="|ㅤ|" class="contact__menu-item contact__menu-item_empty" />
+                    </ul>
+                </div>
+                <div class="footer-item">
+                    <h6 th:text="|Учителям|" class="footer-title contact-title" />
+                    <ul class="contact__menu">
+                        <li th:text="|Наставничество|" class="contact__menu-item" />
+                        <li th:text="|ㅤ|" class="contact__menu-item" />
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>

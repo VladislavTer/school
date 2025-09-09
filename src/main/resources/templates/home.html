@@ -1,0 +1,219 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" type="text/css" th:href="@{/css/style.css}">
+    <link rel="stylesheet" type="text/css" th:href="@{/css/generalStyle.css}">
+    <script th:src="@{/js/jquery-3.7.0.js}" defer></script>
+    <script th:src="@{/js/home.js}" defer></script>
+    <script th:src="@{/js/script.js}" defer></script>
+</head>
+<body>
+<div class="overlay"></div>
+    <nav th:insert="blocks/nav :: nav"></nav>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header__container">
+                <div class="header__container-img"></div>
+                <div class="header__container_info">
+                    <p th:text="|Муниципальное общеобразовательное учреждение г. Владимира «Средняя общеобразовательная школа № 22» (МБОУ «СОШ № 22»)|" class="header__container-subtitle"/>
+                    <h1 th:text="|КАЧЕСТВЕНННОЕ ОБРАЗОВАНИЕ|" class="header__container-title"/>
+                    <img th:src="@{/images/today.svg}">
+                    <p th:text="|Успешное будущее - завтра!|" class="header__container-info"/>
+                    <button class="header__container-btn">
+                        <i class="icon-bookmark-empty"></i>
+                        <a href="/reception">Порядок поступления в школу</a>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="main">
+            <section class="main__section sectionFirst">
+                <div class="wordDirector__container">
+                    <div>
+                        <img th:src="@{/images/director.svg}">
+                        <h2 th:text="|И.о. директора Осокин Олег Владиславович|" class="sectionFirst-title" />
+                        <p th:text="|Дорогие друзья! Я рад приветствовать вас на сайте муниципального бюджетного общеобразовательного учреждения города Владимира «Средней общеобразовательной школы №22»!|" class="sectionFirst-info" />
+                        <button th:text="|Закрыть|" class="sectionFirst-btnClose"></button>
+                    </div>
+                </div>
+                <div class="sectionFirst__info">
+                    <img th:src="@{/images/director.svg}">
+                    <h2 th:text="|И.о. директора Осокин Олег Владиславович|" class="sectionFirst-title" />
+                    <p th:text="|Дорогие друзья! Я рад приветствовать вас на сайте муниципального бюджетного общеобразовательного учреждения города Владимира «Средней общеобразовательной школы №22»!...|" class="sectionFirst-info" />
+                    <button th:text="|Читать полностью|" class="sectionFirst-btn">
+                        <i class="icon-book"></i>
+                    </button>
+                </div>
+                <div class="sectionFirst__img"></div>
+            </section>
+            <section class="main__section sectionSecond">
+                <div class="sectionSecond__container_buttons">
+                    <div class="sectionSecond_buttons">
+                        <button th:text="|Новости|" class="news-btn" />
+                        <button th:text="|Анонсы|" class="announcements-btn" />
+                    </div>
+                </div>
+                <div class="sectionSecond__container">
+                    <div class="prev__container">
+                        <button th:text="|<|" class="slider-btn prev-btn" />
+                    </div>
+                    <div class="slider__container">
+                        <div class="slide curry">
+                            <div class="card karamell__card">
+                                <img th:src="@{/images/karamell.svg}">
+                                <p th:text="|07.11.2024 12:21:00|" class="date" />
+                                <h3 th:text="|Фестиваль «Карамель»|" class="card-title" />
+                                <button th:text="|Подробнее|" class="card-btn karamell-btn" />
+                            </div>
+                            <div class="card ticket__card">
+                                <img th:src="@{/images/ticket1.svg}">
+                                <p th:text="|25.10.2024 13:35:00|" class="date" />
+                                <h3 th:text="|Билет в будущее|" class="card-title" />
+                                <button th:text="|Подробнее|" class="card-btn" />
+                            </div>
+                            <div class="card ticketTwo__card">
+                                <img th:src="@{/images/ticket2.svg}">
+                                <p th:text="|25.10.2024 13:32:00|" class="date" />
+                                <h3 th:text="|Билет в будущее|" class="card-title" />
+                                <button th:text="|Подробнее|" class="card-btn" />
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="card karamell__card">
+                                <img th:src="@{/images/receptionInThenClass.jpg}" style="border-radius: 15px;">
+                                <p th:text="|01.08.2024 11:16:00|" class="date" />
+                                <h3 th:text="|Итоги конкурсного отбора в 10 класс|" class="card-title" />
+                                <button th:text="|Подробнее|" class="card-btn" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next__container">
+                        <button th:text="|>|" class="slider-btn next-btn" />
+                    </div>
+                </div>
+            </section>
+            <section class="main__section sectionThreed">
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/globus.svg}" class="globus-img">
+                        <h4 th:text="|Приём в школу|" class="sectionTreed__card-title globus-title" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/calendar.svg}" class="card-img">
+                        <h4 th:text="|Расписание, учебные периоды, каникулы |" class="sectionTreed__card-title card-titleSecond" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/documents.svg}" class="card-img">
+                        <h4 th:text="|Документы|" class="sectionTreed__card-title card-titleSecond" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/molniya.svg}" class="molniya-img">
+                        <h4 th:text="|Платные образовательные услуги|" class="sectionTreed__card-title molniya-title" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/document.svg}" class="document-img">
+                        <h4 th:text="|Школьное питание|" class="sectionTreed__card-title document-title" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+                <div class="sectionThreed__card">
+                    <div class="sectionThreed__card_container">
+                        <img th:src="@{/images/phone.svg}" class="card-img">
+                        <h4 th:text="|Контакты|" class="sectionTreed__card-title card-titleSecond" />
+                    </div>
+                    <a th:text="|Перейти ->|" class="sectionTreed__card-link" />
+                </div>
+            </section>
+            <section class="main__section sectionFourth">
+                <div class="infoAbout__container">
+                    <div>
+                        <h5 th:text="|О школе|" class="sectionFirst-title about-title" />
+                        <p th:text="|Муниципальное общеобразовательное учреждение г. Владимира «Средняя общеобразовательная школа № 22» (МБОУ «СОШ № 22»)|" class="header__container-subtitle about-subtitle"/>
+                        <p th:text="|Принцип работы нашего учреждения - «Школа внутри города - город внутри школы». Мы открыты к сотрудничеству и совместным проектам. Школе на Стрелецкой - чуть более 70-ти лет! Эти семь десятилетий вместили в себя традиции и историю, сотни выпускников, которыми мы гордимся и неповторимый педагогический стиль, и самое главное - любовь к детям и преданность делу, которому мы служим! В истории нашей школы ещё много чистых страниц! Мы смотрим в будущее и движемся вперёд!|" class="sectionFirst-info about-info" />
+                        <button th:text="|Закрыть|" class="about-close"/>
+                    </div>
+                </div>
+                <div class="sectionFourth__container-img"></div>
+                <div class="sectionFourth__container">
+                    <h5 th:text="|О школе|" class="sectionFirst-title about-title" />
+                    <p th:text="|Муниципальное общеобразовательное учреждение г. Владимира «Средняя общеобразовательная школа № 22» (МБОУ «СОШ № 22»)|" class="header__container-subtitle about-subtitle"/>
+                    <p th:text="|Принцип работы нашего учреждения - «Школа внутри города - город внутри школы». Мы открыты к сотрудничеству и совместным проектам. Школе на Стрелецкой - чуть более 70-ти лет! Эти семь десятилетий вместили в себя традиции и историю, сотни выпускников, которыми мы гордимся и неповторимый педагогический стиль, и самое главное - любовь к детям и преданность делу, которому мы служим! В истории нашей школы ещё много чистых страниц! Мы смотрим в будущее и движемся вперёд!...|" class="sectionFirst-info about-info" />
+                    <a th:text="|Читать полностью...|" class="about-link"/>
+                </div>
+            </section>
+            <section class="main__section sectionMap">
+                <div class="mapQR__container">
+                    <a href="http://qrcoder.ru" target="_blank"><img src="http://qrcoder.ru/code/?https%3A%2F%2Fyandex.ru%2Fmaps%2Forg%2Fsrednyaya_obshcheobrazovatelnaya_shkola_22%2F1005961654%2F%3Fll%3D40.389566%252C56.130831%26z%3D16.63&4&0" width="96" height="96" border="0" title="QR код"></a>
+                </div>
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Aefced8eb2466bd8bdd76d5fe737e788bd00c2e93cfb31bbc31ef4c87ad594a09&amp;source=constructor" width="1400" height="550" frameborder="0"></iframe>
+            </section>
+        </main>
+    </div>
+    <section class="main__section sectionFiveth">
+        <div class="sectionFiveth__container">
+            <h5 th:text="|Полезная информация|" class="sectionFirst-title" />
+            <div class="sectionFiveth__container-box">
+                <div class="sectionFiveth__container_wrapper">
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Мошеннические схемы. Профилактика от мошенничесства|" class="sectionFiveth-box_info"/>
+                    </div>
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Министерство просвещения Российской Федерации|" class="sectionFiveth-box_info"/>
+                    </div>
+                </div>
+                <div class="sectionFiveth__container_wrapper">
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Школьное питание ОНФ|" class="sectionFiveth-box_info"/>
+                    </div>
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Группа школы Вконтакте|" class="sectionFiveth-box_info"/>
+                    </div>
+                </div>
+                <div class="sectionFiveth__container_wrapper">
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Администрация г. Владимира|" class="sectionFiveth-box_info"/>
+                    </div>
+                    <div class="sectionFiveth-box">
+                        <span class="sectionFiveth-box_span">
+                            <i class="icon-ok"></i>
+                        </span>
+                        <p th:text="|Управление образования администрации г. Владимира|" class="sectionFiveth-box_info"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

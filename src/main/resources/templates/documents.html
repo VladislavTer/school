@@ -1,0 +1,123 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+    <script th:src="@{/js/document.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <div class="about__container-btn">
+            <button class="about-btn" data-href="/about">Основные сведения</button>
+            <button class="about-btn" data-href="/guide">Руководство</button>
+            <button class="about-btn" data-href="/legislative-map">Законодательная карта</button>
+            <button class="about-btn active" data-href="/documents">Документы</button>
+            <button class="about-btn" data-href="/paid-services">Услуги</button>
+        </div>
+        <h2 class="about-subtitle">Главная > Сведения об образовательной органзации > Документы</h2>
+        <h1 class="about-title">Документы</h1>
+        <div class="about__container documents__container">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Документы</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Устав образовательной организациии</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Ustav_01.11.2024_1731967339.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">График оценочных процедур</h3>
+                <button class="download-btn"  data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/GrafikOcenochnihProcedur_MBOU_01.09.2024_1731994307.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Правила приёма поступающих</h3>
+                <button class="download-btn"  data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Pravila_priema_MBOU_01.09.2023_1731967375.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Режим занятий обучающихся</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Rezhim_zanyat_MBOU_14.06.2023_1700076099.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Формы, периодичность и порядок текущего контроля успеваемости и промежуточной аттестации обучающихся</h3>
+                <button class="download-btn"  data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Formi_sroki_kontrolya_30.08.2023_1694361734.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Порядок и основания перевода, отчисления и восстановления обучающихся</h3>
+                <button class="download-btn"  data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Perevod_MBOU_01.09.2022_1674552241.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Отчет о результатах самообследования</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Othet_o_samoobsledovanii_16.04.2022_1670612719.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+                <h3 class="about__container-title">Коллективный договор</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Kol_dogovor_28.05.2021.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+            </div>
+        </div>
+        <section class="main__section">
+            <div class="about__container documentColumnD__container">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Документы об оказании платных образовательных услуг</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <h3 class="about__container-title">Образец договора об оказании платных образовательных услуг</h3>
+                    <button class="download-btn" data-href="https://docviewer.yandex.ru/view/2022915271/?page=1&*=9CpazUsbuQtxU61akXWuk8jFfZh7InVybCI6InlhLWJyb3dzZXI6Ly80RFQxdVhFUFJySlJYbFVGb2V3cnVPeGJHNHlzcTdhZFVxOHFPdWd0SmtSZmpNc1hrQTR6LThtV3Z5aC0tUjFXTklwdncxZC1YaU1TQkZBeFlLajByVWF4SkRuSXNDWjlJMEgwUmV4MkFKcnRlUlRVYU5yVTJhcHJ5UFpCMS00OXA0TEtET2s3c29pSlN2dG5Xb2VJR3c9PT9zaWduPUtMMHhBQ3dYWmQ0TFdjRTNCTDNMYU5LN1Jlalh1YzVNQ0ZINWxjLXJYaUU9IiwidGl0bGUiOiJEb2dvdm9yX3BsYXRuX29icmF6X3VzbHVnXzAxLjA5LjIwMjJfMTY3NDIyNTkxMy5kb2MiLCJub2lmcmFtZSI6ZmFsc2UsInVpZCI6IjIwMjI5MTUyNzEiLCJ0cyI6MTczNjYwODQxNTk3NiwieXUiOiI1NDEzNzA4OTMxNjc1Njg0NDkxIn0%3D">
+                        <i class="icon-download"></i>
+                        Скачать документ
+                    </button>
+                    <h3 class="about__container-title">Документ об утверждении стоимости обучения по каждой образовательной программе</h3>
+                    <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Stoimost_obuch_01.09.2022_1674225901.pdf">
+                        <i class="icon-download"></i>
+                        Скачать документ
+                    </button>
+                    <h3 class="about__container-title">Порядок оказания платных образовательных услуг</h3>
+                    <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/Poryadok_platn_uslug_01.09.2022_1674552283.pdf">
+                        <i class="icon-download"></i>
+                        Скачать документ
+                    </button>
+                </div>
+            </div>
+            <div class="about__container documentColumnD__container">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Родительская плата</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <h3 class="about__container-title">Документ об установлении размера платы, взимаемой с родителей (законных представителей) за присмотр и уход за детьми, осваивающими образовательные программы дошкольного образования в организациях, осуществляющих образовательную деятельность, за содержание детей в образовательной организации, реализующей образовательные программы начального общего, основного общего или среднего общего образования, если в такой образовательной организации созданы условия для проживания обучающихся в интернате, либо за осуществление присмотра и ухода за детьми в группах продленного дня в образовательной организации, реализующей образовательные программы начального общего, основного общего или среднего общего образования</h3>
+                    <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/document/RazmerPlati_01.09.2022_1674552503.pdf">
+                        <i class="icon-download"></i>
+                        Скачать документ
+                    </button>
+                </div>
+            </div>
+        </section>
+        <div class="about__container about__containerLast documents__containerTwo">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Документы</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Предписания органов, осуществляющих государственный контроль (надзор) в сфере образования</h3>
+                <h3 class="about__container-title">Отчеты об исполнении предписаний органов, осуществляющих государственный контроль (надзор) в сфере образования</h3>
+            </div>
+        </div>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+    <script th:src="@{/js/about.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+    <div class="wrapper">
+        <main class="main">
+            <div class="about__container-btn">
+                <button class="about-btn active" data-href="/about">Основные сведения</button>
+                <button class="about-btn" data-href="/guide">Руководство</button>
+                <button class="about-btn" data-href="/legislative-map">Законодательная карта</button>
+                <button class="about-btn" data-href="/documents">Документы</button>
+                <button class="about-btn" data-href="/paid-services">Услуги</button>
+            </div>
+            <h2 class="about-subtitle">Главная > Сведения об образовательной органзации > Oсновные сведения</h2>
+            <h1 class="about-title">Основные сведения</h1>
+            <div class="about__container">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Общий раздел</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <h3 class="about__container-title">Наименование образовательной организации</h3>
+                    <p class="about__container-info">Муниципальное бюджетное общеобразовательное учреждение г.Владимира Средняя общеобразовательная школа №22</p>
+                    <h3 class="about__container-title">Дата создания образовательной организации</h3>
+                    <p class="about__container-info">1950 г.</p>
+                </div>
+            </div>
+            <section class="main__section">
+                <div class="about__container">
+                    <div class="about__container_label">
+                        <h2 class="about__container_label-title">Учредители образовательной организации</h2>
+                    </div>
+                    <div class="about__container_wrapper">
+                        <h3 class="about__container-title">Наименование учредителя</h3>
+                        <p class="about__container-info">Муниципальное образование город Владимир, имеющее статус городского округа. Управление образования и молодежной политики Администрации г. Владимира</p>
+                        <h3 class="about__container-title">Фамилия, имя, отчество руководителя учредителя образовательной организации</h3>
+                        <p class="about__container-info">Чуркин Роман Валерьевич</p>
+                        <h3 class="about__container-title">Юридический адрес</h3>
+                        <p class="about__container-info">600005, г. Владимир, <a href="https://yandex.ru/maps/192/vladimir/house/ulitsa_gorkogo_62/YEkYdQ9lSkUHQFtsfX11d31lZg==/?ll=40.386142%2C56.146026&z=18.34">ул. Горького, д. 62</a></p>
+                        <h3 class="about__container-title">Контактный телефон</h3>
+                        <p class="about__container-info">
+                            <a href="tel:+74922537085">+7 (4922) 53-70-85</a>
+                        </p>
+                        <h3 class="about__container-title">Адрес сайта учредителя в сети Интернет</h3>
+                        <p class="about__container-info">
+                            <a href="https://edu.vladimir-city.ru">https://edu.vladimir-city.ru</a>
+                        </p>
+                        <h3 class="about__container-title">Адрес электронной почты</h3>
+                        <p class="about__container-info">
+                            <a href="mailto:education@vladimir-city.ru">education@vladimir-city.ru</a>
+                        </p>
+                        <h3 class="about__container-title">Место нахождения образовательной организации</h3>
+                        <p class="about__container-info">
+                            <a href="https://yandex.ru/maps/org/srednyaya_obshcheobrazovatelnaya_shkola_22/1005961654/?ll=40.389365%2C56.130967&z=18.26">г. Владимир, ул.Стрелецкая, д.7-а.</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="about__container">
+                    <div class="about__container_label">
+                        <h2 class="about__container_label-title">Сведения об образовательных программах</h2>
+                    </div>
+                    <div class="about__container_wrapper">
+                        <h3 class="about__container-title">Наименования образовательных программ</h3>
+                        <p class="about__container-info">Основная образовательная программа начального общего образования</p>
+                        <h3 class="about__container-title">Наличие или отсутствие государственной аккредитации образовательной деятельности по реализуемым образовательным программам</h3>
+                        <p class="about__container-info">Имеется</p>
+                        <h3 class="about__container-title">Свидетельство о государственной аккредитации или выписка из ГИС Реестр организаций, осуществляющих образовательную деятельность по имеющим государственную аккредитацию образовательным программам</h3>
+                        <button class="download-btn download-btnOne">
+                            <i class="icon-download"></i>
+                            Скачать документ
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <div class="about__container about__containerLast">
+                <div class="about__container_label">
+                    <h2 class="about__container_label-title">Лицензия на осуществление образовательной деятельности</h2>
+                </div>
+                <div class="about__container_wrapper">
+                    <h3 class="about__container-title">Лицензия на осуществление образовательной деятельности (с приложениями)</h3>
+                    <button class="download-btn download-btnTwo">
+                        <i class="icon-download"></i>
+                        Скачать документ
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

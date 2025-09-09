@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+    <script th:src="@{/js/about.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <h2 class="about-subtitle">Главная > Сведения об образовательной органзации > Школьное питание</h2>
+        <h1 class="about-title">Школьное питание</h1>
+        <div class="qr__container">
+            <img th:src="@{/images/schoolMenu.svg}" class="qr-img">
+            <p class="qr-description">Наведите камеру вашего мобильного телефона на QR-код для просмотра меню школьной столовой</p>
+        </div>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

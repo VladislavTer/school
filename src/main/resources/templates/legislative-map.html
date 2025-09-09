@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <div class="about__container-btn">
+            <button class="about-btn" data-href="/about">Основные сведения</button>
+            <button class="about-btn" data-href="/guide">Руководство</button>
+            <button class="about-btn active" data-href="/legislative-map">Законодательная карта</button>
+            <button class="about-btn" data-href="/documents">Документы</button>
+            <button class="about-btn" data-href="/paid-services">Услуги</button>
+        </div>
+        <h2 class="about-subtitle">Главная > Сведения об образовательной органзации > Законодательная карта</h2>
+        <h1 th:text="${title}" class="about-title"></h1>
+        <table>
+            <thead>
+            <tr>
+                <th>Название подраздела</th>
+                <th>Наличие подраздела на сайте</th>
+                <th>Наличие требуемых информационных материалов в подразделе</th>
+                <th>Адресная ссылка на подраздел Сайта в сети Интернет</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Основные сведения</td>
+                <td>Да</td>
+                <td>Да</td>
+                <td><a href="http://localhost:8080/about">hhttp://localhost:8080/about</a></td>
+            </tr>
+            <tr>
+                <td>Структура и органы управления образовательной организацией</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/struct/">http://t426768.sch.obrazovanie33.ru/sveden/struct/</a></td>
+            </tr>
+            <tr>
+                <td>Документы</td>
+                <td>Да</td>
+                <td>Да</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/document/">http://t426768.sch.obrazovanie33.ru/sveden/document/</a></td>
+            </tr>
+            <tr>
+                <td>Образование</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/education/">http://t426768.sch.obrazovanie33.ru/sveden/education/</a></td>
+            </tr>
+            <tr>
+                <td>Образовательные стандарты и требования</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/eduStandarts">http://t426768.sch.obrazovanie33.ru/sveden/eduStandarts</a></td>
+            </tr>
+            <tr>
+                <td>Руководство</td>
+                <td>Да</td>
+                <td>Да</td>
+                <td><a href="http://localhost:8080/guide">http://localhost:8080/guide</a></td>
+            </tr>
+            <tr>
+                <td>Педагогический состав</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/employees/">http://t426768.sch.obrazovanie33.ru/sveden/employees/</a></td>
+            </tr>
+            <tr>
+                <td>Стипендии и меры поддержки обучающихся</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/grants/">http://t426768.sch.obrazovanie33.ru/sveden/grants/</a></td>
+            </tr>
+            <tr>
+                <td>Платные образовательные услуги</td>
+                <td>Да</td>
+                <td>Да</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/paid_edu/">http://t426768.sch.obrazovanie33.ru/sveden/paid_edu/</a></td>
+            </tr>
+            <tr>
+                <td>Финансово-хозяйственная деятельность</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/budget/">http://t426768.sch.obrazovanie33.ru/sveden/budget/</a></td>
+            </tr>
+            <tr>
+                <td>Вакантные места для приема (перевода) обучающихся</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/vacant/">http://t426768.sch.obrazovanie33.ru/sveden/vacant/</a></td>
+            </tr>
+            <tr>
+                <td>Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/dsreda/">http://t426768.sch.obrazovanie33.ru/sveden/dsreda/</a></td>
+            </tr>
+            <tr>
+                <td>Международное сотрудничество</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/cooperation/">http://t426768.sch.obrazovanie33.ru/sveden/cooperation/3</a></td>
+            </tr>
+            <tr>
+                <td>Организация питания в образовательной организации</td>
+                <td>Нет</td>
+                <td>Нет</td>
+                <td><a href="http://t426768.sch.obrazovanie33.ru/sveden/food/">http://t426768.sch.obrazovanie33.ru/sveden/food/</a></td>
+            </tr>
+            </tbody>
+        </table>
+        <p class="table-item">Раздел "Сведения об образовательной организации" выполнены в соответствии с методическими рекомендациями Министерства образования и науки РФ (Рособрнадзор), включая изменения, внесенные в приказе №1968 от 27.11.2017</p>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>

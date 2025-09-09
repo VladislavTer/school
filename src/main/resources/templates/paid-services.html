@@ -1,0 +1,67 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" th:href="@{/images/gerbSchool.svg}" type="image/x-icon">
+    <link rel="stylesheet" th:href="@{/css/fontello.css}">
+    <link rel="stylesheet" th:href="@{/css/generalStyle.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+    <script th:src="@{/js/document.js}" defer></script>
+</head>
+<body>
+<nav th:insert="blocks/nav :: nav"></nav>
+
+<div class="wrapper">
+    <main class="main">
+        <div class="about__container-btn">
+            <button class="about-btn" data-href="/about">Основные сведения</button>
+            <button class="about-btn" data-href="/guide">Руководство</button>
+            <button class="about-btn" data-href="/legislative-map">Законодательная карта</button>
+            <button class="about-btn" data-href="/documents">Документы</button>
+            <button class="about-btn active" data-href="/paid-services">Услуги</button>
+        </div>
+        <h2 class="about-subtitle">Главная > Сведения об образовательной органзации > Платные образовательные услуги</h2>
+        <h1 class="about-title">Платные образовательные услуги</h1>
+        <div class="about__container about__containerLast documents__containerThree">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Образец договора об оказании платных образовательных услуг</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Образец договора об оказании платных образовательных услуг</h3>
+                <button class="download-btn" data-href="https://docviewer.yandex.ru/view/2022915271/?page=1&*=7dKJ0hseZSIQfbKutiiX1JllJV17InVybCI6InlhLWJyb3dzZXI6Ly80RFQxdVhFUFJySlJYbFVGb2V3cnVNV081LWZvTUtoNGw3VmxxRS1lOUt0VWxuZXN0NHFrckFHNEpOZTFFZGdPbC1YN0stSkhTSkdBVXJPWnQyYlctSWg4WXhFbHg1R1JCSGxvZ3lFZTdzRXFKakdybnk4NmdHZlFQMjl3M0M3OHljbXg5NlM5OFBYckg1eXRXX0Z4MkE9PT9zaWduPTNrR1dpRXVmV043VXRRY0Q5MXpNZ3Q1eEtxZF9EazM4ZUgyWm9JV19LYTA9IiwidGl0bGUiOiJEb2dvdm9yX3BsYXRuaWVfb2JyYXpfdXNsdWdhXzE2NzQyMjYzNTEuZG9jIiwibm9pZnJhbWUiOmZhbHNlLCJ1aWQiOiIyMDIyOTE1MjcxIiwidHMiOjE3MzY2MDkyNjM3MzIsInl1IjoiNTQxMzcwODkzMTY3NTY4NDQ5MSJ9">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+            </div>
+        </div>
+        <div class="about__container about__containerLast documents__containerThree">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Документ об утверждении стоимости обучения по каждой образовательной программе</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Наименование образовательной программы</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/paid_edu/Stoimost_obuch_0_01.09.2022_1674226374.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+            </div>
+        </div>
+        <div class="about__container about__containerLast documents__containerThree">
+            <div class="about__container_label">
+                <h2 class="about__container_label-title">Порядок оказания платных образовательных услуг</h2>
+            </div>
+            <div class="about__container_wrapper">
+                <h3 class="about__container-title">Порядок оказания платных образовательных услуг</h3>
+                <button class="download-btn" data-href="https://t426768.sch.obrazovanie33.ru/sveden/paid_edu/Poryadok_platn_uslug_Date_01.09.2022_1674552328.pdf">
+                    <i class="icon-download"></i>
+                    Скачать документ
+                </button>
+            </div>
+        </div>
+    </main>
+</div>
+<footer th:insert="blocks/footer :: footer"></footer>
+</body>
+</html>
